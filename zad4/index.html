@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamiczne CV</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+
+        >
+        <main class="content-grid"></main>
+
+        
+        <section class="card controls">
+            <h2>Ustawienia CV</h2>
+
+            <button id="sections-toggle" type="button">
+                Zwiń sekcje CV
+            </button>
+
+            <label for="skill-search">Wyszukaj umiejętność:</label>
+            <input
+                type="text"
+                id="skill-search"
+                placeholder="Np. HTML"
+            >
+
+            <p id="search-message" aria-live="polite"></p>
+
+            <button id="contact-toggle" type="button">
+                Pokaż dane kontaktowe
+            </button>
+        </section>
+
+        <footer>
+            <p>© 2026 Dynamiczne CV</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

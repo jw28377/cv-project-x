@@ -1,0 +1,35 @@
+
+{
+    "name": "Piotr Nowak",
+    "position": "Junior IT Support Specialist",
+    "description": "Student informatyki zainteresowany administracją systemami komputerowymi, sieciami i nowymi technologiami. Chcę rozwijać swoje umiejętności techniczne i zdobywać doświadczenie w branży IT.",
+    "education": [
+        {
+            "period": "2024 – obecnie",
+            "title": "Studia informatyczne",
+            "place": "Uniwersytet Przykładowy"
+        }
+    ],
+    "experience": [
+        {
+            "period": "2022 – 2024",
+            "title": "Pracownik obsługi klienta",
+            "place": "Firma Przykładowa",
+            "responsibilities": [
+                "Obsługa klientów i rozwiązywanie problemów.",
+                "Praca z systemami komputerowymi.",
+                "Organizacja codziennych obowiązków."
+            ]
+        }
+    ],
+    "skills": [
+        "HTML i podstawy CSS",
+        "Podstawy JavaScript",
+        "Obsługa systemu Windows",
+        "Komunikacja w języku angielskim"
+    ],
+    "contact": {
+        "email": "jan.kowalski@example.com",
+        "github": "https://github.com/jw28377"
+    }
+}

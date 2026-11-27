@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jan Kowalski | CV</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <header class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">CURRICULUM VITAE</p>
+
+                <h1>Jan Kowalski</h1>
+                <h2>Junior IT Support Specialist</h2>
+
+                <p class="intro">
+                    Student informatyki zainteresowany administracją
+                    systemami komputerowymi, sieciami i nowymi technologiami.
+                    Chcę rozwijać swoje umiejętności techniczne
+                    i zdobywać doświadczenie w branży IT.
+                </p>
+
+                <a class="contact-button" href="mailto:jan.kowalski@example.com">
+                    Skontaktuj się ze mną
+                </a>
+            </div>
+        </header>
+
+        <main class="content-grid">
+
+            <section class="card">
+                <h2>Wykształcenie</h2>
+
+                <article class="timeline-item">
+                    <p class="date">2024 – obecnie</p>
+                    <h3>Studia informatyczne</h3>
+                    <p>Uniwersytet Przykładowy</p>
+                </article>
+            </section>
+
+            <section class="card">
+                <h2>Doświadczenie zawodowe</h2>
+
+                <article class="timeline-item">
+                    <p class="date">2022 – 2024</p>
+                    <h3>Pracownik obsługi klienta</h3>
+                    <p>Firma Przykładowa</p>
+
+                    <ul>
+                        <li>Obsługa klientów i rozwiązywanie problemów.</li>
+                        <li>Praca z systemami komputerowymi.</li>
+                        <li>Organizacja codziennych obowiązków.</li>
+                    </ul>
+                </article>
+            </section>
+
+            <section class="card">
+                <h2>Umiejętności</h2>
+
+                <label for="skill-search">Wyszukaj umiejętność:</label>
+
+                <input
+                    type="text"
+                    id="skill-search"
+                    placeholder="Np. HTML"
+                >
+
+                <ul class="skills-list" id="skills-list">
+                    <li>HTML i podstawy CSS</li>
+                    <li>Podstawy JavaScript</li>
+                    <li>Obsługa systemu Windows</li>
+                    <li>Komunikacja w języku angielskim</li>
+                </ul>
+
+                <p id="search-message" aria-live="polite"></p>
+            </section>
+
+            <section class="card">
+                <h2>Kontakt</h2>
+
+                <button id="contact-toggle" type="button">
+                    Pokaż dane kontaktowe
+                </button>
+
+                <div id="contact-details" hidden>
+                    <p>
+                        E-mail:
+                        <a href="mailto:jan.kowalski@example.com">
+                            jan.kowalski@example.com
+                        </a>
+                    </p>
+
+                    <p>
+                        GitHub:
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+                            Mój profil GitHub
+                        </a>
+                    </p>
+                </div>
+            </section>
+
+        </main>
+
+        <section class="card controls">
+            <h2>Ustawienia CV</h2>
+
+            <button id="sections-toggle" type="button">
+                Zwiń sekcje CV
+            </button>
+        </section>
+
+        <footer>
+            <p>© 2026 Jan Kowalski</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
